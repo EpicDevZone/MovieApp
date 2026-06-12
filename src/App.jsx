@@ -71,7 +71,7 @@ const App = () => {
         loading={loading}
         activeGenre={genre}
         onFilterChange={handleFilterChange}
-        onLoadMore={handleLoadMore}  
+        onLoadMore={handleLoadMore}
         hasMore={hasMore}
       />
     </>
